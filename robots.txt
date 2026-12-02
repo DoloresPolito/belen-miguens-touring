@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /preview/
+Disallow: /_ff/
+Sitemap: https://ff-belen-miguens-touring.pages.dev/sitemap.xml
